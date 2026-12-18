@@ -1,16 +1,25 @@
-## Hi there 👋
+# Alexander Zavoloko
+**DevOps & Platform Engineer** · 6 years of experience
 
-<!--
-**Imperfectwow/Imperfectwow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build and operate cloud platforms on **AWS**, with infrastructure as code in **Terraform** and workloads running on **Kubernetes**. My focus is platform engineering: making infrastructure reliable, repeatable, and easy for development teams to ship on.
 
-Here are some ideas to get you started:
+## Core expertise
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Focus |
+| --- | --- |
+| Cloud | AWS architecture and operations |
+| Infrastructure as Code | Terraform modules, state management, multi-environment design || Containers & Orchestration | Kubernetes, workload deployment and operations |
+| Platform Engineering | Internal platforms, automation, developer experience |
+## What I work on
+
+- Designing AWS infrastructure that is secure, observable, and cost-aware
+- Building reusable Terraform modules instead of one-off configurations
+- Running Kubernetes platforms teams can deploy to with confidence
+- Automating the repetitive parts of infrastructure and delivery
+
+## Currently building
+A reference AWS EKS platform — Terraform, Kubernetes, and GitOps — documented with architecture decisions, security and cost notes, and CI checks. Coming to this profile soon.
+## Connect
+
+- LinkedIn: [alexander-zavoloko](https://www.linkedin.com/in/alexander-zavoloko/)
+- GitHub: [@Imperfectwow](https://github.com/Imperfectwow)
